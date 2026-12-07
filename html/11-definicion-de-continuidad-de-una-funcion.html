@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx3ch7e9-1ssjuus9z">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>1.1. Definición de continuidad de una función | Análisis I</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../idevices/trueorfalse/trueorfalse.js"></script><link rel="stylesheet" href="../idevices/trueorfalse/trueorfalse.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx3ch7e9-1ssjuus9z" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Límites y continuidad: Continuidad</a>
+</li>
+<li class="current-page-parent"> <a href="../html/1-funciones-continuas.html" class="daddy">1. Funciones continuas</a>
+<ul class="other-section">
+<li class="active"> <a href="../html/11-definicion-de-continuidad-de-una-funcion.html" class="active no-ch">1.1. Definición de continuidad de una función</a>
+</li>
+<li> <a href="../html/12-continuidad-de-una-funcion-en-un-intervalo.html" class="no-ch">1.2. Continuidad de una función en un intervalo</a>
+</li>
+<li> <a href="../html/13-teoremas-de-la-continuidad.html" class="daddy">1.3. Teoremas de la continuidad</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li> <a href="../html/2-funciones-discontinuas.html" class="daddy">2. Funciones discontinuas</a>
+<ul class="other-section">
+<li> <a href="../html/21-tipos-de-discontinuidades.html" class="no-ch">2.1. Tipos de discontinuidades</a>
+</li>
+<li> <a href="../html/22-ejemplos-practicos-.html" class="no-ch">2.2. Ejemplos prácticos </a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/3-ejercicios.html" class="no-ch">3. Ejercicios</a>
+</li>
+</ul>
+</nav><main id="page-mx3ch7e9-1ssjuus9z" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis I</p>
+<p class="package-subtitle">Límites y continuidad: Continuidad</p></div>
+<div class="page-header"><h1 class="page-title">1.1. Definición de continuidad de una función</h1></div>
+</header><div id="page-content-page-mx3ch7e9-1ssjuus9z" class="page-content">
+<article id="block-mx3ch7ea-fah1gabxf" class="box no-header sin-titulo">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx3ch7ea-kkrdmzvl8" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx3ch7ea-kkrdmzvl8&quot;}">
+<div class="exe-text-template">
+    <p style="text-align: justify;">Ya conoces algunas funciones y unas pocas características de las mismas. Ahora nos planteamos estudiar algebraicamente una característica que se observa a simple vista en la gráfica de una función: su continuidad. Gráficamente observamos que una función es continua ya que su gráfica nos se rompe, está hecha de un sólo trazo. Pero no siempre disponemos de la gráfica de una función. Además, esta característica de continuidad va a influir sobre otras como veremos más adelante.</p>
+</div>
+</div>
+</div>
+</article><article id="block-mx3ch7ea-pbmdt8ls9" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Continuidad en un punto.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx3ch7ea-czdvxxhaw" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx3ch7ea-czdvxxhaw&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="10" style="width: 100%; background-color: #bfedd2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>Si tenemos una función \(f(x)\) diremos que es <b><span style="color: #007932;">continua</span> </b>en un punto \(x=a\) cuando se cumpla que:</p>
+<h4 style="text-align: center;"><span style="color: #075e22;">\(f(a)=\lim\limits_{x \to a} f(x) \)</span></h4>
+<p> <span style="font-family: inherit; font-size: inherit;">Así, se deben cumplir tres cosas:</span></p>
+<p><strong>1)</strong> Que podamos calcular \(f(a)\)</p>
+<p><strong>2)</strong> Que exista \(\lim\limits_{x \to a} f(x) \), para ello sabemos que deben existir los límites laterales y coincidir, es decir:</p>
+<div style="text-align: center;">\(\lim\limits_{x \to a^-} f(x)=\lim\limits_{x \to a^+} f(x)=\lim\limits_{x \to a} f(x) \)</div>
+<p> </p>
+<p><strong>3)</strong> Por último, que la función en el punto coincida con el límite, es decir:</p>
+<div style="text-align: center;">\(f(a)=\lim\limits_{x \to a} f(x) \)</div>
+<div style="text-align: center;"><br /></div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</article><article id="block-mx3ch7ea-ka2nbrdxs" class="box caja-morada boton-morado">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_v_o_f.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Verdadero o Falso</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx3ch7ea-g3qo69i45" class="idevice_node trueorfalse" data-idevice-path="../idevices/trueorfalse/" data-idevice-type="trueorfalse" data-idevice-component-type="json" data-idevice-json-data="{&quot;id&quot;:&quot;idevice-mx3ch7ea-g3qo69i45&quot;,&quot;typeGame&quot;:&quot;TrueOrFalse&quot;,&quot;eXeGameInstructions&quot;:&quot;&lt;p&gt;Marca la respuesta correcta en cada caso:&lt;/p&gt;&quot;,&quot;eXeIdeviceTextAfter&quot;:&quot;&quot;,&quot;msgs&quot;:{&quot;msgStartGame&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTime&quot;:&quot;Tiempo por pregunta&quot;,&quot;msgNoImage&quot;:&quot;Pregunta sin imágenes&quot;,&quot;msgScoreScorm&quot;:&quot;La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.&quot;,&quot;msgEndGameScore&quot;:&quot;Comience la partida antes de guardar la puntuación.&quot;,&quot;msgOnlySaveScore&quot;:&quot;¡Solo puede guardar la puntuación una vez!&quot;,&quot;msgOnlySave&quot;:&quot;Solo puede guardar una vez&quot;,&quot;msgYouScore&quot;:&quot;Su puntuación&quot;,&quot;msgAuthor&quot;:&quot;Autoría&quot;,&quot;msgOnlySaveAuto&quot;:&quot;Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.&quot;,&quot;msgSaveAuto&quot;:&quot;Su puntuación se guardará automáticamente después de cada pregunta.&quot;,&quot;msgSeveralScore&quot;:&quot;Puede guardar la puntuación tantas veces como quiera&quot;,&quot;msgYouLastScore&quot;:&quot;La última puntuación guardada es&quot;,&quot;msgActityComply&quot;:&quot;Ya ha realizado esta actividad.&quot;,&quot;msgPlaySeveralTimes&quot;:&quot;Puede realizar esta actividad cuantas veces quiera&quot;,&quot;msgUncompletedActivity&quot;:&quot;Actividad no completada&quot;,&quot;msgSuccessfulActivity&quot;:&quot;Actividad superada. Puntuación: %s&quot;,&quot;msgUnsuccessfulActivity&quot;:&quot;Actividad no superada. Puntuación: %s&quot;,&quot;msgPassScore&quot;:&quot;Puntuación mínima necesaria para aprobar esta actividad: %s&quot;,&quot;msgTypeGame&quot;:&quot;Verdadero o falso&quot;,&quot;msgFeedback&quot;:&quot;Retroalimentación&quot;,&quot;msgSuggestion&quot;:&quot;Sugerencia&quot;,&quot;msgSolution&quot;:&quot;Solución&quot;,&quot;msgQuestion&quot;:&quot;Pregunta&quot;,&quot;msgTrue&quot;:&quot;Verdadero&quot;,&quot;msgFalse&quot;:&quot;Falso&quot;,&quot;msgOk&quot;:&quot;Correcto&quot;,&quot;msgKO&quot;:&quot;Incorrecto&quot;,&quot;msgShow&quot;:&quot;Mostrar&quot;,&quot;msgHide&quot;:&quot;Ocultar&quot;,&quot;msgCheck&quot;:&quot;Comprobar&quot;,&quot;msgReboot&quot;:&quot;¡Prueba otra vez!&quot;,&quot;msgScore&quot;:&quot;Puntuación&quot;,&quot;msgWeight&quot;:&quot;Peso&quot;,&quot;msgNext&quot;:&quot;Siguiente&quot;,&quot;msgPrevious&quot;:&quot;Anterior&quot;,&quot;textButtonScorm&quot;:&quot;Guardar la puntuación&quot;},&quot;questionsRandom&quot;:false,&quot;percentageQuestions&quot;:100,&quot;isTest&quot;:false,&quot;time&quot;:0,&quot;attemptsNumber&quot;:1,&quot;questionsGame&quot;:[{&quot;question&quot;:&quot;&lt;p&gt;La función \\(f(x)=\\dfrac{3}{x^2+x}\\) es continua en \\(x=2\\)&lt;/p&gt;&quot;,&quot;feedback&quot;:&quot;&quot;,&quot;suggestion&quot;:&quot;&quot;,&quot;solution&quot;:1},{&quot;question&quot;:&quot;&lt;p&gt;La función \\(f(x)=\\dfrac{3}{x^2+x}\\) es continua en \\(x=-3\\)&lt;/p&gt;&quot;,&quot;feedback&quot;:&quot;&quot;,&quot;suggestion&quot;:&quot;&quot;,&quot;solution&quot;:1},{&quot;question&quot;:&quot;&lt;p&gt;La función \\(f(x)=\\dfrac{3}{x^2+x}\\) es continua en \\(x=0\\) &lt;/p&gt;&quot;,&quot;feedback&quot;:&quot;&quot;,&quot;suggestion&quot;:&quot;&quot;,&quot;solution&quot;:0},{&quot;question&quot;:&quot;&lt;p&gt;La función  \\(f(x)=\\dfrac{3}{x^2+x}\\) es continua en \\(x=-1\\) &lt;/p&gt;&quot;,&quot;feedback&quot;:&quot;&quot;,&quot;suggestion&quot;:&quot;&quot;,&quot;solution&quot;:0}],&quot;isScorm&quot;:0,&quot;textButtonScorm&quot;:&quot;Guardar la puntuación&quot;,&quot;repeatActivity&quot;:true,&quot;weighted&quot;:100,&quot;evaluation&quot;:false,&quot;evaluationID&quot;:&quot;&quot;,&quot;passScoreMode&quot;:&quot;global&quot;,&quot;passScoreCustom&quot;:5,&quot;showSlider&quot;:false,&quot;ideviceId&quot;:&quot;idevice-mx3ch7ea-g3qo69i45&quot;}" data-idevice-template="trueorfalse.html">
+<div class="exe-trueorfalse-container">
+  
+    <div class="game-evaluation-ids js-hidden" data-id="idevice-mx3ch7ea-g3qo69i45" data-evaluationb="false" data-evaluationid=""></div>
+        <div class="TOFP-instructions"><p>Marca la respuesta correcta en cada caso:</p></div>
+        <div class="TOFP-MainContainer" data-instance="idevice-mx3ch7ea-g3qo69i45" id="tofPMainContainer-idevice-mx3ch7ea-g3qo69i45">
+            <div class="TOFP-GameContainer" id="tofPGameContainer-idevice-mx3ch7ea-g3qo69i45">
+                <div class="TOFP-GameScoreBoard TOFP-EHidden">
+                    <div class="TOFP-TimeNumber">
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <p id="tofPPTime-idevice-mx3ch7ea-g3qo69i45" class="TOFP-PTime">00:00:</p>
+                    </div>
+                </div>
+                <div class="TOFP-MessgeDiv" id="tofPMessageDiv-idevice-mx3ch7ea-g3qo69i45">
+                    <div class="TOFP-Message" id="tofPMessage-idevice-mx3ch7ea-g3qo69i45"></div>
+                </div>
+                <div class="TOFP-StartGameDiv TOFP-EHidden" id="tofPStartGameDiv-idevice-mx3ch7ea-g3qo69i45">
+                    <button  id="tofPStartGame-idevice-mx3ch7ea-g3qo69i45" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="TOFP-Multimedia " id="tofPMultimedia-idevice-mx3ch7ea-g3qo69i45">
+                </div>
+                <div class="TOFP-CheckTestDiv TOFP-EHidden" id="tofPCheckTestDiv-idevice-mx3ch7ea-g3qo69i45">
+                    <button id="tofPCheckTest-idevice-mx3ch7ea-g3qo69i45" type="button" class="btn btn-primary">Comprobar</button>
+                    <button id="tofRebootTest-idevice-mx3ch7ea-g3qo69i45" type="button" class="btn btn-primary TOFP-EHidden">¡Prueba otra vez!</button>
+                </div>
+        </div> 
+        </div>
+        <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+        <div class="TOFP-After"></div>
+        <div class="questionsMedia" style="display:none"></div>
+</div>
+
+</div>
+</div>
+</article><article id="block-mx3ch7ea-ksbgovrid" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Continuidad lateral. Continuidad en un intervalo.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx3ch7eb-dld2tjrv1" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx3ch7eb-dld2tjrv1&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="10" style="width: 100%; background-color: #bfedd2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>De forma análoga a como definimos los límites laterales en el tema 2, podemos hablar de las continuidades laterales de una función.</p>
+<p>La función \(f(x)\) es <span style="color: #007932;"><b>continua por la izquierda</b></span> en \(x=b\) si</p>
+<ul>
+<li>existen \(f(b)\) y \(\lim\limits_{x \to b^-} f(x) \)  y</li>
+</ul>
+<p><br /></p>
+<ul>
+<li>se cumple que \(f(b)=\lim\limits_{x \to b^-} f(x) \) .</li>
+</ul>
+<p><br /></p>
+<p>Por su parte será <span style="color: #007932;"><b>continua por la derecha</b></span> en \(x=a\) si</p>
+<ul>
+<li>existe \(f(a)\)  y \(\lim\limits_{x \to a^+} f(x) \)  y</li>
+</ul>
+<p><br /></p>
+<ul>
+<li>se cumple que \(f(a)=\lim\limits_{x \to a^+} f(x) \) .</li>
+</ul>
+<p> </p>
+<p style="text-align: justify;">Como consecuencia de lo anterior diremos que una función <img src="../content/resources/eXe_LaTeX_math_2.5.gif" exe_math_latex="resources/eXe_LaTeX_math_2.5.gif.tex" exe_math_size="4" align="absmiddle" /> es <span style="color: #007932;"><b>continua en un intervalo</b> </span><img src="../content/resources/eXe_LaTeX_math_6.3.gif" exe_math_latex="resources/eXe_LaTeX_math_6.3.gif.tex" exe_math_size="4" align="absmiddle" /> si la función es continua en todos los puntos interiores del intervalo y además es continua a la derecha de a y a la izquierda de b. Si el intervalo fuese abierto estas dos últimas condiciones sobrarían.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</article><article id="block-mx4g5pht-0di4cuu8j" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796114432080-i29cf1881" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796114432080-i29cf1881&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 20px;">
+<div style="flex: 1 1 340px;">
+<p style="margin-top: 0px; text-align: justify;">Una fábrica envasadora tiene una cinta por la que circulan las botellas que van a llenarse. Las botellas se llenan a lo largo de una curva descrita por la función \(g(x) = x^2 + 2x - 1\). Tras llenarse, en el punto \((-2, k)\) se le pone el tapón a las botellas, siguiendo por la curva anterior hasta el punto de abscisa \(x = 1\) en el que las botellas deben seguir una línea recta para llegar al almacén. Todo este proceso se ha automatizado siguiendo la siguiente función:</p>
+<p style="text-align: center; margin: 14px 0;">\[f(x) = \begin{cases} x^2 + 2x - 1 &amp; \text{si } x &lt; -2 \\ k &amp; \text{si } x = -2 \\ x^2 + 2x - 1 &amp; \text{si } -2 &lt; x \le 1 \\ ax + b &amp; \text{si } x &gt; 1 \end{cases}\]</p>
+<p style="margin-bottom: 0px; text-align: justify;">Ahora la máquina se ha desconfigurado y, puesto que la cinta que recorren las botellas no se rompe, <strong>debemos investigar qué se debe cumplir para que la función sea continua en \(\boldsymbol{x = -2}\) y en \(\boldsymbol{x = 1}\).</strong></p>
+</div>
+<div style="flex: 0 1 250px; margin: 0 auto; text-align: center;"><img src="../content/resources/fabrica.jpg" alt="Fábrica envasadora" style="max-width: 100%; height: auto; border-radius: 6px; border: 1px solid #bbdefb; display: block; margin: 0 auto;" />
+<p style="font-size: 0.82em; color: #546e7a; margin: 6px 0 0 0; line-height: 1.4;"><br /></p>
+</div>
+</div>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Continuidad en \(x = -2\)</h4>
+<p>Vamos a comprobar si se cumplen las tres condiciones de continuidad en \(x = -2\):</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Valor de la función en el punto</strong></p>
+<p style="margin-bottom: 0;">Por la definición de la función a trozos, sabemos que:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f(-2) = k \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Existencia del límite \(\displaystyle \boldsymbol{\lim_{x \to -2} f(x)}\)</strong></p>
+<p>Calculamos los límites laterales:</p>
+<ul>
+<li><strong>Por la izquierda</strong> (valores menores que \(-2\)): \[ \lim_{x \to -2^-} f(x) = \lim_{x \to -2^-} \left(x^2 + 2x - 1\right) = (-2)^2 + 2(-2) - 1 = 4 - 4 - 1 = -1 \]</li>
+<li><strong>Por la derecha</strong> (valores mayores que \(-2\)): \[ \lim_{x \to -2^+} f(x) = \lim_{x \to -2^+} \left(x^2 + 2x - 1\right) = (-2)^2 + 2(-2) - 1 = 4 - 4 - 1 = -1 \]</li>
+</ul>
+<p style="margin-bottom: 0;">Como ambos límites laterales coinciden, el límite existe y vale \(\displaystyle \lim_{x \to -2} f(x) = -1\).</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>3. Igualdad entre el valor de la función y el límite</strong></p>
+<p style="margin-bottom: 0;">Para que \(f\) sea continua en \(x = -2\) debe cumplirse:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f(-2) = \lim_{x \to -2} f(x) \implies \boldsymbol{k = -1} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 22px; margin-bottom: 12px; font-size: 1.1em;">2. Continuidad en \(x = 1\)</h4>
+<p>Estudiamos ahora las tres condiciones de continuidad en \(x = 1\):</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Valor de la función en el punto</strong></p>
+<p style="text-align: center; margin-bottom: 0;">\[ f(1) = 1^2 + 2(1) - 1 = 2 \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Existencia del límite \(\displaystyle \boldsymbol{\lim_{x \to 1} f(x)}\)</strong></p>
+<p>Calculamos los límites laterales:</p>
+<ul>
+<li><strong>Por la izquierda</strong> (valores menores que \(1\)): \[ \lim_{x \to 1^-} f(x) = \lim_{x \to 1^-} \left(x^2 + 2x - 1\right) = 1^2 + 2(1) - 1 = 2 \]</li>
+<li><strong>Por la derecha</strong> (valores mayores que \(1\)): \[ \lim_{x \to 1^+} f(x) = \lim_{x \to 1^+} (ax + b) = a(1) + b = a + b \]</li>
+</ul>
+<p style="margin-bottom: 0;">Para que el límite exista, ambos laterales deben coincidir: <strong>\(\boldsymbol{a + b = 2}\)</strong>.</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>3. Igualdad entre el valor de la función y el límite</strong></p>
+<p style="margin-bottom: 0;">La tercera condición queda garantizada automáticamente al imponer la igualdad de los límites laterales:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f(1) = \lim_{x \to 1} f(x) \implies 2 = a + b \]</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 18px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión final:</strong> Para que la función sea continua en \(x = -2\) y en \(x = 1\), debe cumplirse que <strong>\(\boldsymbol{k = -1}\)</strong> y que <strong>\(\boldsymbol{a + b = 2}\)</strong>. </div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/1-funciones-continuas.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/12-continuidad-de-una-funcion-en-un-intervalo.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
